@@ -164,6 +164,17 @@ What each role may do on Arcsecond.local. A role holds everything the roles to i
 - **Browse the data packages.** A member sees every package. Packages are shared with people on the cloud only, so a visitor of an installation sees none.
 - **See one's own upload keys.** Everyone sees their own keys only.
 
+## Telescope hosting
+
+| | Visitor | Member | Admin |
+| --- | :---: | :---: | :---: |
+| Open and close tenant workspaces, and create their first account |  |  | ✓ |
+| Give a tenant its place: one of the host's roofs or a dome of its own, and its network addresses |  |  | ✓ |
+| See every telescope of the site: where it stands, whether it is parked, who observes |  | ✓ | ✓ |
+| Stop and park a tenant's telescope under one of the host's roofs |  | ✓ | ✓ |
+
+- **Open and close tenant workspaces, and create their first account.** In the host's portal of a telescope farm only, as every right of this section.
+
 ## Not governed by role
 
 - **Reading and answering an invitation.** The invitation decides: whoever holds its link reads it, and the person invited answers it.
