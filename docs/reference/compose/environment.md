@@ -22,7 +22,6 @@ A `$` in a value is interpolated by compose. Quotes, backslashes and `#` break t
 | --- | --- | --- |
 | `SECRET_KEY` | written by `arcsecond setup` | Django's secret key: signs sessions and tokens. Generated once; changing it logs everyone out. |
 | `AUTH_JWT_SIGNING_KEY` | written by `arcsecond setup` | Signs the access tokens of the web interface and the CLI. Changing it logs everyone out. |
-| `AGENT_JWT_SIGNING_KEY` | written by `arcsecond setup` | Signs the tokens of the equipment agents talking to the Control Room. |
 | `FIELD_ENCRYPTION_KEY` | written by `arcsecond setup` | Encrypts sensitive fields in the database — external-storage credentials among them. Losing it makes those fields unreadable. |
 | `SHARED_DATA_PATH` | written by `arcsecond setup` | The folder on this machine where the installation keeps everything it persists: data files, previews, caches, database backups. Mounted as /data inside the containers. Asked at setup. |
 | `POSTGRES_USER` | written by `arcsecond setup` | The database role. Stable across installs. |
@@ -60,10 +59,6 @@ A `$` in a value is interpolated by compose. Quotes, backslashes and `#` break t
 ## `AUTH_JWT_SIGNING_KEY` {#auth_jwt_signing_key}
 
 *Written by `arcsecond setup`.* Signs the access tokens of the web interface and the CLI. Changing it logs everyone out.
-
-## `AGENT_JWT_SIGNING_KEY` {#agent_jwt_signing_key}
-
-*Written by `arcsecond setup`.* Signs the tokens of the equipment agents talking to the Control Room.
 
 ## `FIELD_ENCRYPTION_KEY` {#field_encryption_key}
 

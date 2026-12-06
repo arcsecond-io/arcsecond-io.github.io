@@ -76,9 +76,9 @@ does not generate such keys.
 
 The containers all see the same shortened value, so an installation that runs with these warnings is fine as it is.
 On a **brand new** installation that has not started yet, the cleaner move is to open `.env` and remove every `$` from
-`SECRET_KEY`, `AUTH_JWT_SIGNING_KEY` and `AGENT_JWT_SIGNING_KEY` (or delete `.env` and rerun `arcsecond setup` with an
-up-to-date CLI). Do not touch these three keys on an installation that already has users: they sign every session
-token, and changing them logs everyone out.
+its values (or delete `.env` and rerun `arcsecond setup` with an up-to-date CLI). Do not touch `SECRET_KEY` and
+`AUTH_JWT_SIGNING_KEY` on an installation that already has users: they sign every session token, and changing them
+logs everyone out.
 
 
 ## "Could not find an Arcsecond.local installation"

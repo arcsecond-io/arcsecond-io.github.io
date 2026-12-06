@@ -115,7 +115,7 @@ external drive — whatever your operational practice is):
 |-----------------------------------|--------------------------------------------------------------------------------------|
 | `$SHARED_DATA_PATH/db_backups/`   | The DB dumps themselves.                                                             |
 | `$SHARED_DATA_PATH/`              | All uploaded data files and generated media — Postgres does **not** store these.     |
-| `.env`                            | DB password, Django `SECRET_KEY`, `AUTH_JWT_SIGNING_KEY`, `AGENT_JWT_SIGNING_KEY`, `FIELD_ENCRYPTION_KEY`. Without this, a restored DB is unusable: JWT-signed sessions break and field-level encrypted columns become unreadable. Keep it `chmod 600` and treat it like a private key. |
+| `.env`                            | DB password, Django `SECRET_KEY`, `AUTH_JWT_SIGNING_KEY`, `FIELD_ENCRYPTION_KEY`. Without this, a restored DB is unusable: JWT-signed sessions break and field-level encrypted columns become unreadable. Keep it `chmod 600` and treat it like a private key. |
 | `docker-compose.yml`              | Only if you have customised it — otherwise `arcsecond setup` rewrites it from the packaged template. |
 
 Putting `.env` and the DB backups in the **same** off-host bucket means an
