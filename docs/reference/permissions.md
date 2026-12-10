@@ -52,6 +52,8 @@ What each role may do on Arcsecond.local. A role holds everything the roles to i
 | See the all-sky cameras' frames and night products | ✓ | ✓ | ✓ |
 
 - **Create and edit observing sites.** On a telescope farm, only in the host's portal: the host defines the site, and its tenants are given it to read.
+- **Create, edit and delete telescopes.** On a telescope farm, not in the host's portal: the host runs the site, and its telescopes are its tenants'.
+- **Create, edit and delete observing setups.** On a telescope farm, not in the host's portal.
 - **Assign setups to visitors for a range of observing nights.** A visitor operates an assigned setup during the nights of the assignment, and reads it, its telescope and its equipment at any time.
 - **See the equipment, its Alpaca servers and devices.** The site context is the weather station, the safety monitors, the all-sky cameras and the webcams: every visitor sees them.
 
