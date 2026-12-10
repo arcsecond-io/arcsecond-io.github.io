@@ -110,3 +110,23 @@ data [stored on the installation itself](./storage):
 ::: info
 An option to restrict the scan to specific folders is in the works.
 :::
+
+## Nights taken before the destination
+
+On a self-hosted installation, the nights taken before a storage became the destination stay
+where they were written: on the installation's own disk. Making a storage the destination
+changes where the next nights go, and leaves the past ones untouched.
+
+To move them, open **Headquarters › Data Storages** and select the destination. Under the
+storages, Arcsecond says how many past nights are on the installation's disk, and offers to
+move them there:
+
+* nights move one at a time, oldest first, and only once a night is entirely on the storage
+  is it deleted from the installation's disk;
+* tonight's frames come first: the move waits while they are pushed;
+* a night that cannot move (the storage is unreachable, say) stays where it is, whole, and is
+  listed with the reason and a **Retry** button;
+* a move can be cancelled at any time: the night being copied stays where it is.
+
+Tonight's night itself is never moved: it stays on the disk it started on, and can be moved
+from the next day on.
