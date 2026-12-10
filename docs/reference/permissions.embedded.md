@@ -29,7 +29,7 @@ What each role may do on Arcsecond.local. A role holds everything the roles to i
 - **Invite members, change their roles and remove them.** Nobody changes or removes a member whose role is above their own, or grants a role above their own.
 - **Create an account with a password.** The new account gets at most the role of the person who creates it.
 - **Record and read one's own use of the tools.** Everyone reaches their own records only.
-- **Edit the installation's settings, such as its mail server.** Self-hosted installations.
+- **Edit the installation's settings, such as its mail server.** Self-hosted installations. On a telescope farm, only in the host's portal: the installation is the host's, and its tenants' portals have no such settings.
 
 ## License
 
@@ -37,7 +37,7 @@ What each role may do on Arcsecond.local. A role holds everything the roles to i
 | --- | :---: | :---: | :---: |
 | Activate the installation's license and validate a license key |  |  | Owners only |
 
-- **Activate the installation's license and validate a license key.** Self-hosted installations.
+- **Activate the installation's license and validate a license key.** Self-hosted installations. On a telescope farm, only in the host's portal.
 
 ## Sites and equipment
 
