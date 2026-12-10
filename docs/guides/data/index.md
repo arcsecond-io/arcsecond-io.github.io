@@ -75,6 +75,6 @@ with the [CLI / Python module](/reference/upload).
 ### Data Distribution & Sharing
 
 Group datasets into [data packages](./datapackages) and share them by email. A package is dynamic: receivers always
-download its latest content.
+download its latest content. A sharing's link works for a week unless you choose another duration, or none at all.
 
 <ToolShot tool="data-sharing" no-caption />
