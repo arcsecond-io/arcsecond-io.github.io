@@ -170,8 +170,15 @@ Then open a fresh PowerShell window. More Windows-specific cases are covered in
 - Arcsecond.local is now accessible at the following address: [http://localhost:5555](http://localhost:5555)
 - That address only works on this machine. To let the rest of the observatory in from their own computers, see
   [Reach it from other computers](/start/network).
-- You can login as `admin` / `admin`. We recommend that you change this password as soon as possible, by opening your
-  "Account" panel, from the bottom-left menu.
+- The first page you see sets up the installation, in three steps:
+  1. **Your account.** Choose the username you sign in with and a password (8 characters or more). You become the
+     owner of the installation, and you are signed in straight away. There is no default password to change.
+  2. **What the installation runs**: an observatory, or a telescope farm hosting the telescopes of others. It is
+     answered once; to change it later, write to [team@arcsecond.io](mailto:team@arcsecond.io).
+  3. **The license.** Enter your email address, then the 6-digit code sent to it. If the Arcsecond licensing service
+     cannot be reached, you may go on without activating and finish it later, within the activation period.
+- The setup page is open to whoever reaches it first, until the owner's account is chosen. Do it right after the
+  installation, before telling anyone else the address.
 - Before exploring the Arcsecond interface, you may want to create your first observing site, by clicking on the
   "Attach a Site" button, in the the top-right of the Times bar.
 
