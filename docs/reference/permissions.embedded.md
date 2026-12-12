@@ -19,14 +19,16 @@ What each role may do on Arcsecond.local. A role holds everything the roles to i
 | Edit the observatory's information and settings |  |  | ✓ |
 | Sign in from the command-line tool or from another app |  | ✓ | ✓ |
 | See the members, their e-mail addresses and the invitations |  | ✓ | ✓ |
-| Invite members, change their roles and remove them |  |  | ✓ |
+| Invite people to join the portal |  | ✓ | ✓ |
+| Change members' roles, remove them, and resend or cancel invitations |  |  | ✓ |
 | Create an account with a password |  |  | ✓ |
 | Read the activity feed |  | ✓ | ✓ |
 | See the observatory's statistics |  | ✓ | ✓ |
 | Record and read one's own use of the tools | Their own | ✓ | ✓ |
 | Edit the installation's settings, such as its mail server |  |  | ✓ |
 
-- **Invite members, change their roles and remove them.** Nobody changes or removes a member whose role is above their own, or grants a role above their own.
+- **Invite people to join the portal.** An invitation grants the member role unless another is chosen, and never a role above the inviter's own.
+- **Change members' roles, remove them, and resend or cancel invitations.** Nobody changes or removes a member whose role is above their own, or grants a role above their own.
 - **Create an account with a password.** The new account gets at most the role of the person who creates it.
 - **Record and read one's own use of the tools.** Everyone reaches their own records only.
 - **Edit the installation's settings, such as its mail server.** Self-hosted installations. On a telescope farm, only in the host's portal: the installation is the host's, and its tenants' portals have no such settings.
