@@ -1,6 +1,6 @@
 {
   "program": "arcsecond",
-  "version": "4.5.0",
+  "version": "4.7.1",
   "commands": [
     {
       "name": "allsky",
@@ -45,11 +45,25 @@
       "group": true
     },
     {
+      "name": "disks",
+      "page": "disks.md",
+      "audience": "operator",
+      "summary": "Disks of this machine to attach as Local Disk storages.",
+      "group": true
+    },
+    {
       "name": "doctor",
       "page": "doctor.md",
       "audience": "operator",
       "summary": "Check that the installation works, is reachable, and can reach what it needs.",
       "group": false
+    },
+    {
+      "name": "license",
+      "page": "license.md",
+      "audience": "operator",
+      "summary": "Is this installation licensed, and if not, why not.",
+      "group": true
     },
     {
       "name": "login",

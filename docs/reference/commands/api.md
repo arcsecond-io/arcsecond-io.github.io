@@ -4,7 +4,7 @@ visibility: public
 audience: operator
 tier: reference
 source: generated
-cli: "4.5.0"
+cli: "4.7.1"
 ---
 
 # `arcsecond api`
