@@ -37,9 +37,24 @@ That is the complete list to hand your IT department if the observatory network 
 
 GCN identifies each consumer individually — there are no shared Arcsecond credentials. Your installation gets its own identity, its own quota, and its own revocation switch.
 
-1. Sign in (or create an account) at <https://gcn.nasa.gov/quickstart>.
-2. Follow the *Start streaming GCN Notices* flow to create **client credentials**. When asked for a scope, select **`gcn.nasa.gov/kafka-public-consumer`**.
-3. Copy the **client ID** and **client secret** it shows you.
+1. Open <https://gcn.nasa.gov> and click **Start streaming GCN Notices**.
+2. Click **Sign in / Sign up**, and sign in or create an account. Use the same way of signing in each time (password,
+   Google, Facebook): GCN does not link accounts, and your credentials belong to the one that created them.
+3. At *Select Credentials*, give the credentials a **name** (`Arcsecond`, for instance), keep the **scope**
+   **`gcn.nasa.gov/kafka-public-consumer`**, and click **Create New Credentials**. The secret is not shown yet.
+4. At *Customize Alerts*, tick any one notice type, and click **Generate Code**. The choice does not matter: it only
+   changes the example on the next page, and Arcsecond subscribes to its own list.
+5. In the **Python** tab, copy the two values between quotes, after `client_id=` and `client_secret=`. Ignore the rest:
+   there is nothing to install or run.
+
+To see them again later, open <https://gcn.nasa.gov/user/credentials>, click **Select** next to the credentials, and
+repeat steps 4 and 5.
+
+::: warning Unused credentials expire after 30 days
+GCN disables credentials that have not connected for 30 days, and they cannot be used again. A running alerts service
+stays connected, so this only concerns an installation stopped for a month, or credentials created and never used: create
+new ones, then follow *Configure* below. GCN sends a reminder by e-mail 9 days before.
+:::
 
 ## Configure
 
@@ -77,7 +92,7 @@ The heartbeat line repeats at most once per hour — that is the liveness signal
 | --- | --- |
 | `arcsecond status` does not list `alerts` | The service is not in your `docker-compose.yml`. Run `arcsecond setup --with-alerts`, then `arcsecond start`. |
 | Log says `GCN credentials not configured — transient alerts disabled` | The two `.env` keys are empty. Follow *Configure* above, then `arcsecond restart alerts`. |
-| Repeated authentication/SASL errors in the log | GCN rejected your credentials. Re-create them at <https://gcn.nasa.gov/quickstart> (check the scope is `gcn.nasa.gov/kafka-public-consumer`), update `.env`, then `arcsecond restart alerts`. |
+| Repeated authentication/SASL errors in the log | GCN rejected your credentials: a value is incomplete, or they were deleted or have expired after 30 days unused. Re-create them at <https://gcn.nasa.gov/quickstart> (check the scope is `gcn.nasa.gov/kafka-public-consumer`), update `.env`, then `arcsecond restart alerts`. |
 | Connected, but no heartbeat line | An outbound connection to the names above is likely blocked, most often port 9092. Test from the host: `curl -sI https://auth.gcn.nasa.gov`, then `curl -v telnet://kafka.gcn.nasa.gov:9092` (it must say *Connected*). |
 | Log says `Installation not initialized` | The backend has not completed its first boot yet. Run `arcsecond start`, which waits for the backend to be ready, then `arcsecond restart alerts`. |
 
