@@ -4,7 +4,7 @@ visibility: embedded
 audience: admin
 tier: reference
 source: generated
-backend: "7.5.0"
+backend: "7.6.0"
 ---
 
 # Roles and permissions
@@ -104,6 +104,7 @@ What each role may do on Arcsecond.local. A role holds everything the roles to i
 | Create, edit and delete observatory schedule events |  |  | ✓ |
 
 - **Create, edit, run and delete observing sequences and their triggers.** A visitor prepares their sequences at any time, starts or resumes them only during the nights of the assignment and while holding the setup's control, and may pause or stop them at any time.
+- **Create, edit and delete sequence step and task templates.** The templates marked as procedures of the Observer Console are edited by members and above only. A visitor may launch them.
 
 ## Safety and transient alerts
 
@@ -132,6 +133,8 @@ What each role may do on Arcsecond.local. A role holds everything the roles to i
 | See the target lists | Their own | ✓ | ✓ |
 | Create, edit and delete target lists | Their own | ✓ | ✓ |
 | Send a target list to a Virtual Observatory tool |  | ✓ | ✓ |
+| See the observing programmes and their progress | Their own | ✓ | ✓ |
+| Create, edit and delete observing programmes | Their own | ✓ | ✓ |
 | See the night logs | Those of their assigned setup-nights, without the journal | ✓ | ✓ |
 | Create, edit and delete night logs |  | ✓ | ✓ |
 | See observations and calibrations | Their own; calibrations of assigned setup-nights | ✓ | ✓ |
