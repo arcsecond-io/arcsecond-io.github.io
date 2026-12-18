@@ -109,9 +109,9 @@ be while they run, and dawn does not interrupt them. Weather and Sun Avoidance s
 Lost guiding spoils frames but endangers nothing, so it never closes the dome. When the guide star is lost, guiding
 stops correcting the mount and searches for the star where it was. Meanwhile the sequence starts no new frame. It also
 waits while the guiding error is above 2.5″, measured through the guide camera's pixel scale. The frame being taken
-finishes. Once guiding is good again, the night goes on. If it is not good again within 10 minutes, the sequence stops,
-with the reason in its log, and the mount is parked. The dome is left to the weather conditions, and the camera stays
-cold, so that you can resume the sequence when the sky allows.
+finishes. Once guiding is good again, and a star found again has held for a few frames, the night goes on. If it is
+not good again within 10 minutes, the sequence stops, with the reason in its log, and the mount is parked. The dome is
+left to the weather conditions, and the camera stays cold, so that you can resume the sequence when the sky allows.
 
 If a meridian flip fails, the rig is made safe as usual, dome included.
 
