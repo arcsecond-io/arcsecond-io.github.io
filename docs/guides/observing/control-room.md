@@ -25,6 +25,7 @@ the devices of your observatory, and files every frame in [Data Grand Central](/
 | React to gamma-ray bursts and other transients | [Targets of Opportunity](./too-policies) |
 | Take biases, darks and dome flats | [Calibration Manager](./calibration-manager) |
 | Close the observatory when conditions turn bad | [Safety Configuration](./safety-configuration) |
+| Know what Arcsecond does on its own to keep it safe | [Built-in Safety](./built-in-safety) |
 | Measure and correct a polar alignment | [Polar Alignment](./polar-alignment) |
 
 ## Before the first night

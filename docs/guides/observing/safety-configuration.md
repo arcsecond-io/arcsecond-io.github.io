@@ -59,3 +59,6 @@ Every change between GO and NOGO is kept with the conditions that caused it and 
 <ToolShot tool="safety-configuration" :index="1" />
 
 Only admins and owners edit conditions and procedures. Everyone else can read them, and the log.
+
+Some protections act whatever you configure here, such as following the dome until it is closed, and refusing to
+open it under a NOGO. They are explained in [Built-in Safety](./built-in-safety).

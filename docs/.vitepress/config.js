@@ -226,6 +226,7 @@ export default {
                 { text: 'Targets of Opportunity', link: '/guides/observing/too-policies.md' },
                 { text: 'Calibration Manager', link: '/guides/observing/calibration-manager.md' },
                 { text: 'Safety Configuration', link: '/guides/observing/safety-configuration.md' },
+                { text: 'Built-in Safety', link: '/guides/observing/built-in-safety.md' },
                 { text: 'Polar Alignment', link: '/guides/observing/polar-alignment.md' },
               ]
             },
