@@ -277,15 +277,31 @@ export default {
         },
         // Telescope farms (visibility: embedded): in the installations' own
         // documentation only, until the pilot at ObsTech is proven.
-        ...onlyIfIncluded('/guides/farms/network.md', {
+        ...onlyIfIncluded('/guides/farms/index.md', {
           text: 'Telescope farms',
           collapsible: true,
           items: [
-            { text: 'Working on a telescope farm', link: '/guides/farms/tenants.md' },
-            { text: 'Your data on a farm', link: '/guides/farms/tenant-data.md' },
-            { text: "The host's site", link: '/guides/farms/the-site.md' },
-            { text: 'What the host sees', link: '/guides/farms/what-the-host-sees.md' },
-            { text: "Your farm's network (host)", link: '/guides/farms/network.md' },
+            { text: 'Host and tenants', link: '/guides/farms/index.md' },
+            {
+              text: 'For the host',
+              collapsed: false,
+              items: [
+                { text: 'Setting up a farm', link: '/guides/farms/setting-up.md' },
+                { text: 'Tenants and their piers', link: '/guides/farms/opening-tenants.md' },
+                { text: 'Running the site', link: '/guides/farms/running-the-site.md' },
+                { text: "Your farm's network", link: '/guides/farms/network.md' },
+              ]
+            },
+            {
+              text: 'For tenants',
+              collapsed: false,
+              items: [
+                { text: 'Working on a telescope farm', link: '/guides/farms/tenants.md' },
+                { text: 'Your data on a farm', link: '/guides/farms/tenant-data.md' },
+                { text: "The host's site", link: '/guides/farms/the-site.md' },
+                { text: 'What the host sees', link: '/guides/farms/what-the-host-sees.md' },
+              ]
+            },
           ]
         }),
         // The installation's own pages on roles (visibility: embedded).

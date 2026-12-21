@@ -29,7 +29,8 @@ that one. The roof is the host's to open and close:
   Control Room, but you can't command it.
 
 If you have a dome of your own, it is yours: register it like the rest of your rig, and
-your setup drives it as at any observatory.
+your setup drives it as at any observatory. The site's NOGO still closes it, and it never
+opens while the NOGO lasts.
 
 ## Weather and safety
 
