@@ -281,7 +281,11 @@ export default {
           text: 'Telescope farms',
           collapsible: true,
           items: [
-            { text: "Your farm's network", link: '/guides/farms/network.md' },
+            { text: 'Working on a telescope farm', link: '/guides/farms/tenants.md' },
+            { text: 'Your data on a farm', link: '/guides/farms/tenant-data.md' },
+            { text: "The host's site", link: '/guides/farms/the-site.md' },
+            { text: 'What the host sees', link: '/guides/farms/what-the-host-sees.md' },
+            { text: "Your farm's network (host)", link: '/guides/farms/network.md' },
           ]
         }),
         // The installation's own pages on roles (visibility: embedded).

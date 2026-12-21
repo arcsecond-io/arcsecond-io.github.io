@@ -34,7 +34,7 @@ Replace them with your own.
 | Your tenants' browsers (at the pier, or through your VPN) | the server | 5555 | Arcsecond itself, its API and its live updates: everything goes through this one port |
 | The server | each pier's Alpaca servers | the port of each server (`11111`…) | Driving the telescopes, cameras, focusers… of that pier |
 | The server | a pier's live-image proxy | 8765 | A tenant's webcams and all-sky cameras, only if it registers some |
-| The server | each tenant's storage | 445, 22, 21 or 443 | Pushing the tenant's frames: SMB, SFTP, FTP or S3 |
+| The server | each tenant's storage | 445, 22, 21 or 443 | Pushing the tenant's frames: SMB, SFTP, FTP, or S3 and Dropbox over HTTPS |
 | The server | your own site equipment | as you set it | The roofs, weather stations, safety monitors and cameras you register |
 | The server | the Internet | 443 | As on [any installation](/reference/network/): licensing.arcsecond.io is required |
 
