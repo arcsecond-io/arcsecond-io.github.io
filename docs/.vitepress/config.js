@@ -275,6 +275,15 @@ export default {
             { text: 'Permissions & roles', link: '/guides/team/permissions.md' },
           ]
         },
+        // Telescope farms (visibility: embedded): in the installations' own
+        // documentation only, until the pilot at ObsTech is proven.
+        ...onlyIfIncluded('/guides/farms/network.md', {
+          text: 'Telescope farms',
+          collapsible: true,
+          items: [
+            { text: "Your farm's network", link: '/guides/farms/network.md' },
+          ]
+        }),
         // The installation's own pages on roles (visibility: embedded).
         ...onlyIfIncluded('/guides/permissions/index.md', {
           text: 'Permissions',
